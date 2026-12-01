@@ -30,5 +30,6 @@
 <sub>Donations are never expected. A star on the repo helps just as much.</sub>
 
 <br>
+<a href="https://github.com/pepperlinux/unlockr">Unlockr - A Highly Advanced Username search tool that searches of 500+ sites</a>
 
 </div>
